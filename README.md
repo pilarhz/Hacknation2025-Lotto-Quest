@@ -1,7 +1,6 @@
 # 🎲 Lotto Quest
 
 **Przeglądarkowa gra w stylu roguelike.**
-Wspinaj się po rozgałęzionej mapie, wybieraj walki, rzucaj kością D100 i sprawdź, z iloma punktami uda ci się wyjść — jeśli szanse na to pozwolą.
 
 Stworzona w [Phaser 3](https://phaser.io/) podczas **Hackathonu Bydgoszcz 2025**.
 
@@ -37,18 +36,6 @@ Gra kończy się wcześniej, jeśli stracisz wszystkie 3 życia albo twoje punkt
 
 Szanse każdego potwora są losowane od nowa, więc liczba nad nim ma znaczenie — przyjrzyj się mapie, zanim ruszysz.
 
-## 📐 Matematyka w tle
-
-Lotto Quest to nie tylko losowość — pod spodem działa prawdziwy model gry hazardowej. Każde zwykłe starcie ma **RTP (zwrot dla gracza) na poziomie 85%**:
-
-```
-zysk = (1 − szansaWygranej) × procentStraty / szansaWygranej × RTP
-```
-
-Oznacza to, że każda zwykła walka ma **ujemną wartość oczekiwaną**: średnio im dłużej grasz, tym więcej tracisz — dokładnie jak w prawdziwych grach losowych. Potwory wysokiego ryzyka płacą więcej, ale nie pokonają „kasyna”. Jedyny zakład na twoją korzyść to Boss (wartość oczekiwana ×1,25), więc prawdziwe pytanie brzmi: *czy dojdziesz do niego z czymkolwiek w kieszeni?*
-
-Gra pokazuje też komunikaty „O MAŁY WŁOS!” — ten sam rodzaj informacji zwrotnej, którego używają prawdziwe produkty hazardowe, żeby zatrzymać gracza przy grze. Zwróć uwagę, jak to działa na ciebie.
-
 ## 🚀 Uruchomienie lokalnie
 
 Bez budowania i bez instalowania zależności — Phaser ładuje się z CDN.
@@ -60,8 +47,6 @@ python3 -m http.server 8000
 ```
 
 Następnie otwórz <http://localhost:8000>.
-
-> Otwarcie `index.html` bezpośrednio z dysku może w niektórych przeglądarkach blokować ładowanie grafik, dlatego uruchom folder przez dowolny lokalny serwer (Python, `npx serve`, Live Server w VS Code…).
 
 ## 📁 Struktura projektu
 
